@@ -1,8 +1,7 @@
 # logbook
-
 markdown content source for some writing
 
-## add a post
+### add a post
 1. create `posts/your-post-slug.md` 
 
    ```markdown
@@ -22,8 +21,7 @@ and fetches each post at `https://raw.githubusercontent.com/dchicasduena/logbook
 
 the index contains `{ "posts": [{ "slug": "...", "title": "...", "date": "YYYY-MM-DD" }] }` ordered newest first
 
-## add images
-
+### add images
 1. put images in `images/`, optionally in a folder named after the post, such as
    `images/your-post-slug/landscape.jpg`
 2. link to the image in the post using its absolute raw github url:
@@ -37,7 +35,8 @@ the index contains `{ "posts": [{ "slug": "...", "title": "...", "date": "YYYY-M
 
 most images here are either my own or in the public domain
 
-## markdown cheatsheet
+# markdown cheat sheet
+---
 
 # heading 1
 ## heading 2
@@ -56,6 +55,5 @@ most images here are either my own or in the public domain
 - item three
 
 `code`
----
 [link](link)
 ![alt text](link)
